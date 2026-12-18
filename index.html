@@ -412,18 +412,32 @@
         <p class="result-summary">${top.summary}</p>
         <blockquote>${top.quote}</blockquote>
         <div class="catch"><strong>Honest catch:</strong> ${top.catch}</div>
-        <a href="${top.url}" target="_blank" rel="noopener noreferrer" class="cta">${top.cta}</a>
+        <a href="${top.url}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click-' + '${firstKey}', '${top.name} (' + biz + '/' + pain + ')')" class="cta">${top.cta}</a>
       `;
 
       document.getElementById('runner-card').innerHTML = `
         <h4>#2 Option: ${runner.name} · <span style="font-weight:500;color:var(--muted);font-size:12px;">${runner.price}</span></h4>
         <p>${runner.summary}</p>
-        <a href="${runner.url}" target="_blank" rel="noopener noreferrer">${runner.cta}</a>
+        <a href="${runner.url}" target="_blank" rel="noopener noreferrer" onclick="trackEvent('click-runner-' + '${secondKey}', '${runner.name} #2 (' + biz + '/' + pain + ')')">${runner.cta}</a>
       `;
     }
 
-    function setBiz(v) { biz = v; render(); }
-    function setPain(v) { pain = v; render(); }
+    function trackEvent(path, title) {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: path, title: title, event: true });
+      }
+    }
+
+    function setBiz(v) {
+      biz = v;
+      render();
+      trackEvent('filter-biz-' + v, 'Biz: ' + v);
+    }
+    function setPain(v) {
+      pain = v;
+      render();
+      trackEvent('filter-pain-' + v, 'Pain: ' + v);
+    }
     function toggleRunner() {
       showRunner = !showRunner;
       document.getElementById('runner-card').classList.toggle('hidden', !showRunner);
@@ -432,5 +446,6 @@
 
     render();
   </script>
+  <script data-goatcounter="https://exitqb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
