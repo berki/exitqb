@@ -1,0 +1,31 @@
+name: Auto-Post ExitQB Insights
+on:
+  schedule:
+    - cron: '0 16 * * 1,3,5' # Mon, Wed, Fri at 8:00 AM PT / 11:00 AM ET
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run social auto-poster
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: python3 autopost.py
+      - name: Save rotation state
+        run: |
+          git config user.name "exitqb-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/autopost_state.json
+          git diff --staged --quiet || git commit -m "chore: update autopost rotation state"
+          git push

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBooks 3-Year Cost &amp; Savings Calculator (2026) — ExitQB</title>
+  <meta name="description" content="Calculate how much QuickBooks Online + Payroll will cost your business over 3 years compared to Wave, Zoho Books, FreshBooks, and Xero." />
+  <link rel="canonical" href="https://berki.github.io/exitqb/guides/quickbooks-price-increase-calculator.html" />
+  
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-fg: #ffffff;
+      --soft: #f0fdfa;
+      --soft-border: #99f6e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.55;
+    }
+    main { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
+    .topnav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 13px; }
+    .topnav a { color: var(--primary); text-decoration: none; font-weight: 700; }
+    .pill {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.05em;
+      text-transform: uppercase; padding: 4px 11px; border-radius: 999px;
+      background: var(--soft); color: var(--primary); border: 1px solid var(--soft-border);
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 28px; line-height: 1.22; margin: 0 0 10px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 22px 0 8px; }
+    .lead { font-size: 15px; color: var(--muted); margin: 0 0 20px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px; margin-bottom: 16px; box-shadow: 0 4px 16px rgba(15,23,42,0.04);
+    }
+    .card.highlight { border: 2px solid var(--primary); }
+    .badge { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--primary); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    blockquote {
+      margin: 10px 0; padding: 0 0 0 12px; border-left: 3px solid var(--border);
+      font-size: 13px; color: var(--muted); font-style: italic;
+    }
+    .cta {
+      display: inline-block; padding: 12px 18px; border-radius: 12px;
+      background: var(--primary); color: var(--primary-fg); text-decoration: none;
+      font-size: 14px; font-weight: 700; margin-top: 8px;
+    }
+    .cta:hover { background: var(--primary-hover); }
+    .cta.full { display: block; width: 100%; text-align: center; }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 560px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
+    ul { padding-left: 18px; margin: 8px 0; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    .links-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; }
+    @media (min-width: 560px) { .links-grid { grid-template-columns: 1fr 1fr; } }
+    .guide-link {
+      display: block; padding: 11px 12px; border-radius: 12px;
+      background: var(--card); border: 1px solid var(--border);
+      text-decoration: none; color: var(--text); font-size: 13px; font-weight: 600;
+    }
+    .guide-link:hover { border-color: var(--primary); }
+    footer { margin-top: 32px; text-align: center; font-size: 12px; color: var(--muted); }
+    .slider-row { margin-bottom: 14px; }
+    .slider-head { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+    input[type="range"] { width: 100%; accent-color: var(--primary); }
+    .stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+    .stat-val { font-size: 22px; font-weight: 800; color: var(--primary); }
+  </style>
+
+</head>
+<body>
+  <main>
+    <nav class="topnav">
+      <a href="../index.html">← ExitQB 10-Second Matcher</a>
+      <a href="quickbooks-vs-xero.html">QB vs Xero</a>
+    </nav>
+
+    <div class="pill">ExitQB · Free Tool</div>
+    <h1>How Much Is QuickBooks Really Costing You Over 3 Years?</h1>
+    <p class="lead">Slide your current monthly QuickBooks + Payroll bill to see your 3-year total vs. top community switches.</p>
+
+    <section class="card highlight">
+      <div class="slider-row">
+        <div class="slider-head"><span>Current QuickBooks Monthly Bill (Books + Payroll)</span><span id="qb-lbl">$115/mo</span></div>
+        <input id="qb-bill" type="range" min="35" max="450" step="5" value="115" oninput="recalc()" />
+      </div>
+      <div class="slider-row">
+        <div class="slider-head"><span>Expected Annual Intuit Price Hike</span><span id="hike-lbl">12%/yr</span></div>
+        <input id="qb-hike" type="range" min="0" max="25" step="1" value="12" oninput="recalc()" />
+      </div>
+
+      <div class="grid-2" style="margin-top:16px;">
+        <div class="stat-box">
+          <div style="font-size:12px;color:var(--muted);">Estimated 3-Year QuickBooks Cost</div>
+          <div id="qb-3yr" class="stat-val" style="color:#b91c1c;">$4,656</div>
+        </div>
+        <div class="stat-box">
+          <div style="font-size:12px;color:var(--muted);">Potential 3-Year Savings (Zoho/Xero/Wave)</div>
+          <div id="save-3yr" class="stat-val">$2,856 – $4,080</div>
+        </div>
+      </div>
+
+      <table style="margin-top:16px;">
+        <thead><tr><th>Alternative</th><th>Est. 3-Year Cost</th><th>You Save</th></tr></thead>
+        <tbody id="calc-rows"></tbody>
+      </table>
+
+      <a class="cta full" href="../index.html" style="margin-top:16px;">Match My Business to the Best Switch →</a>
+    </section>
+
+    <h2>More QuickBooks Exit Guides</h2>
+    <div class="links-grid">
+      <a class="guide-link" href="quickbooks-vs-xero.html">QuickBooks Online vs Xero (2026) →</a>
+<a class="guide-link" href="quickbooks-vs-wave.html">QuickBooks Online vs Wave for Solo LLCs →</a>
+<a class="guide-link" href="quickbooks-vs-freshbooks.html">QuickBooks vs FreshBooks (2026) →</a>
+<a class="guide-link" href="quickbooks-vs-zoho-books.html">QuickBooks Online vs Zoho Books →</a>
+<a class="guide-link" href="quickbooks-payroll-vs-gusto.html">QuickBooks Payroll vs Gusto (2026) →</a>
+<a class="guide-link" href="quickbooks-alternatives-solo-llc.html">Best QuickBooks Alternatives for Solo LLCs →</a>
+<a class="guide-link" href="quickbooks-alternatives-contractors-deel.html">Paying Global Contractors Without QuickBooks →</a>
+<a class="guide-link" href="quickbooks-desktop-exit-2027.html">QuickBooks Desktop Exit Checklist (Jan 1) →</a>
+<a class="guide-link" href="cheapest-quickbooks-alternatives.html">Cheapest Real QuickBooks Alternatives (2026) →</a>
+    </div>
+
+    <footer>
+      Estimates are illustrative based on typical published US entry/mid plans and exclude promos or custom add-ons.
+    </footer>
+  </main>
+
+  <script>
+    function recalc() {
+      const mo = Number(document.getElementById('qb-bill').value);
+      const hike = Number(document.getElementById('qb-hike').value) / 100;
+      document.getElementById('qb-lbl').textContent = '$' + mo + '/mo';
+      document.getElementById('hike-lbl').textContent = Math.round(hike * 100) + '%/yr';
+
+      const y1 = mo * 12;
+      const y2 = y1 * (1 + hike);
+      const y3 = y2 * (1 + hike);
+      const qb3 = Math.round(y1 + y2 + y3);
+
+      const alts = [
+        { name: 'Wave Starter (Solo)', cost: 0, url: 'https://www.waveapps.com/', key: 'wave' },
+        { name: 'Zoho Books (~$20/mo)', cost: 20 * 36, url: 'https://www.zoho.com/books/', key: 'zoho' },
+        { name: 'FreshBooks (~$25/mo)', cost: 25 * 36, url: 'https://www.freshbooks.com/', key: 'freshbooks' },
+        { name: 'Xero (~$42/mo)', cost: 42 * 36, url: 'https://www.xero.com/us/', key: 'xero' },
+      ];
+
+      document.getElementById('qb-3yr').textContent = '$' + qb3.toLocaleString();
+      const minSave = Math.max(0, qb3 - 42 * 36);
+      const maxSave = qb3;
+      document.getElementById('save-3yr').textContent = '$' + minSave.toLocaleString() + ' – $' + maxSave.toLocaleString();
+
+      document.getElementById('calc-rows').innerHTML = alts.map(a => {
+        const saved = Math.max(0, qb3 - a.cost);
+        return `<tr>
+          <td><a href="${a.url}" target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:700;" onclick="if(window.goatcounter)window.goatcounter.count({path:'calc-click-${a.key}',title:'Calc -> ${a.name}',event:true})">${a.name}</a></td>
+          <td>$${a.cost.toLocaleString()}</td>
+          <td><strong>$${saved.toLocaleString()}</strong></td>
+        </tr>`;
+      }).join('');
+    }
+    recalc();
+  </script>
+  <script data-goatcounter="https://exitqb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

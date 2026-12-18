@@ -13,10 +13,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 radar.py
+      - run: python3 radar.py && python3 build_site.py
       - run: |
           git config user.name "exitqb-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/radar_export.json DAILY_SNAPSHOT.md DAILY_LOG.md
+          git add data/radar_export.json DAILY_SNAPSHOT.md DAILY_LOG.md llms.txt sitemap.xml
           git diff --staged --quiet || git commit -m "chore: daily ExitQB radar refresh"
           git push

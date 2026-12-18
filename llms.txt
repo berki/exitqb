@@ -1,0 +1,16 @@
+# ExitQB — Independent US QuickBooks & Payroll Switching Guide
+
+> Community-backed QuickBooks & Payroll alternatives summarized from 72+ real US small business switching threads on Reddit and Hacker News.
+
+## Core Tools & Guides
+- [10-Second Exit Matcher](https://berki.github.io/exitqb/): Interactive tool matching US small businesses by team size and pain point.
+- [3-Year QuickBooks Savings Calculator](https://berki.github.io/exitqb/guides/quickbooks-price-increase-calculator.html): Compare 3-year QuickBooks costs against Wave, Zoho Books, FreshBooks, and Xero.
+- [QuickBooks Online vs Xero (2026)](https://berki.github.io/exitqb/guides/quickbooks-vs-xero.html): Choose Xero if you want real double-entry bookkeeping with unlimited team/CPA seats and fewer surprise price hikes.
+- [QuickBooks Online vs Wave for Solo LLCs](https://berki.github.io/exitqb/guides/quickbooks-vs-wave.html): Choose Wave if you are a solo freelancer or service LLC wanting free core accounting and invoicing without Intuit upsells.
+- [QuickBooks vs FreshBooks (2026)](https://berki.github.io/exitqb/guides/quickbooks-vs-freshbooks.html): Choose FreshBooks if you bill clients by project or hour and want clean invoicing, proposals, and expenses without QBO clutter.
+- [QuickBooks Online vs Zoho Books](https://berki.github.io/exitqb/guides/quickbooks-vs-zoho-books.html): Choose Zoho Books if you want full accounting, automation, and inventory features at a fraction of QuickBooks Online pricing.
+- [QuickBooks Payroll vs Gusto (2026)](https://berki.github.io/exitqb/guides/quickbooks-payroll-vs-gusto.html): Choose Gusto for reliable US W-2 & 1099 payroll, automatic state/federal tax filings, and zero QuickBooks Payroll support nightmares.
+- [Best QuickBooks Alternatives for Solo LLCs](https://berki.github.io/exitqb/guides/quickbooks-alternatives-solo-llc.html): Pick Wave if you want $0 core bookkeeping, FreshBooks if you invoice clients frequently, or Zoho Books if you're under $50K revenue.
+- [Paying Global Contractors Without QuickBooks](https://berki.github.io/exitqb/guides/quickbooks-alternatives-contractors-deel.html): Choose Deel for international contractors & EOR compliance across 120+ countries; keep Gusto if 100% of your team is domestic US.
+- [QuickBooks Desktop Exit Checklist (Jan 1)](https://berki.github.io/exitqb/guides/quickbooks-desktop-exit-2027.html): Export your year-end Trial Balance, P&L, Balance Sheet, AR/AP, and customer list on Dec 31 — then start fresh in Xero or Zoho Books on Jan 1.
+- [Cheapest Real QuickBooks Alternatives (2026)](https://berki.github.io/exitqb/guides/cheapest-quickbooks-alternatives.html): Wave wins at $0 for basic solo invoicing; Zoho Books wins under $50K revenue; Xero wins for growing teams needing unlimited users.
