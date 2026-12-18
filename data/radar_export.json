@@ -1,0 +1,645 @@
+{
+  "generated_at": "2026-12-18T19:51:44+00:00",
+  "total_signals": 72,
+  "new_signals_this_run": 72,
+  "sources": {
+    "r/QuickBooks": 3,
+    "r/smallbusiness": 3,
+    "Hacker News": 65,
+    "r/Bookkeeping": 1
+  },
+  "top_pains": [
+    [
+      "price_hike",
+      19
+    ],
+    [
+      "desktop_sunset",
+      13
+    ],
+    [
+      "bloat_ux",
+      5
+    ],
+    [
+      "support_lockout",
+      4
+    ],
+    [
+      "payroll_ach",
+      2
+    ]
+  ],
+  "top_alternatives": [
+    [
+      "Xero",
+      15
+    ],
+    [
+      "Wave",
+      6
+    ],
+    [
+      "FreshBooks",
+      6
+    ],
+    [
+      "Zoho Books",
+      4
+    ],
+    [
+      "GnuCash",
+      4
+    ],
+    [
+      "Sage",
+      3
+    ],
+    [
+      "Plaintext (Beancount/Ledger)",
+      3
+    ],
+    [
+      "Odoo",
+      2
+    ],
+    [
+      "Gusto",
+      1
+    ],
+    [
+      "Deel",
+      1
+    ]
+  ],
+  "top_records": [
+    {
+      "id": "reddit_1r43tof",
+      "source": "r/QuickBooks",
+      "date": "2026-02-13",
+      "title": "Best Alternatives to QuickBooks?",
+      "url": "https://www.reddit.com/r/QuickBooks/comments/1r43tof/best_alternatives_to_quickbooks/",
+      "snippet": "Small business owners leaving QuickBooks Online due to price hikes and forced subscription upgrades; top recommendations include Xero, Zoho Books, FreshBooks, and Wave.",
+      "pains": [
+        "price_hike",
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero",
+        "Wave",
+        "FreshBooks",
+        "Zoho Books"
+      ],
+      "intent_score": 95
+    },
+    {
+      "id": "reddit_1mk2v42",
+      "source": "r/smallbusiness",
+      "date": "2025-08-07",
+      "title": "Small business owner here: Any good alternatives to QuickBooks for invoicing?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1mk2v42/small_business_owner_here_any_good_alternatives/",
+      "snippet": "Leaving QuickBooks Desktop, just want a clean invoicing and bookkeeping platform alternative for a small business owner without bloat or crazy pricing. FreshBooks and Wave frequently recommended.",
+      "pains": [
+        "price_hike",
+        "desktop_sunset",
+        "bloat_ux"
+      ],
+      "alternatives": [
+        "Wave",
+        "FreshBooks"
+      ],
+      "intent_score": 95
+    },
+    {
+      "id": "reddit_1kigpqv",
+      "source": "r/QuickBooks",
+      "date": "2025-05-09",
+      "title": "In search of a bookkeeping alternative to QuickBooks (68 comments)",
+      "url": "https://www.reddit.com/r/QuickBooks/comments/1kigpqv/i_am_in_search_of_a_bookkeeping_alternative_to/",
+      "snippet": "QuickBooks subscription expired and looking to switch away from Intuit cloud lock-in. Commenters discuss Wave, Zoho One, Sage 50, GnuCash, and Quicken Classic Business.",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [
+        "Wave",
+        "Zoho Books",
+        "Sage",
+        "GnuCash"
+      ],
+      "intent_score": 85
+    },
+    {
+      "id": "hn_41602216",
+      "source": "Hacker News",
+      "date": "2024-09-20",
+      "title": "Show HN: I've Built an Accounting System",
+      "url": "https://news.ycombinator.com/item?id=41602216",
+      "snippet": ">1. Intuit discontinued QB desktop on may 31 this year. That is false. They have switched to subscription licensing instead of perpetual license. Accountants can still purchase their version of Quickbooks, and yes the price just about doubled in the last few years, to about $1,000 but it's still available.",
+      "pains": [
+        "price_hike",
+        "desktop_sunset"
+      ],
+      "alternatives": [],
+      "intent_score": 85
+    },
+    {
+      "id": "hn_50801509",
+      "source": "Hacker News",
+      "date": "2026-12-07",
+      "title": "So all software is free as in money now?",
+      "url": "https://news.ycombinator.com/item?id=50801509",
+      "snippet": "QBO has gone up in price more over the last 6 years than gas, groceries, housing and higher ed!! its a total racket LazyBooks is a qb alternative at $19 a month. It imports from QuickBooks Online, so you don't start over. and it uses AI to pick a category for each transaction, but you approve every one, so nothing gets",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [],
+      "intent_score": 75
+    },
+    {
+      "id": "hn_45497958",
+      "source": "Hacker News",
+      "date": "2025-10-07",
+      "title": "Microsoft is plugging more holes that let you use Windows 11 without MS account",
+      "url": "https://news.ycombinator.com/item?id=45497958",
+      "snippet": "Well, I wasn't trying to dispute that general home uses can get by on Linux, just that industry is a large user base that isn't going to switch because the software they depend on is tied to an OS. QuickBooks is used by a lot of people, and their web product is not an alternative to the desktop app",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [],
+      "intent_score": 75
+    },
+    {
+      "id": "hn_41707920",
+      "source": "Hacker News",
+      "date": "2024-10-01",
+      "title": "GnuCash 5.9",
+      "url": "https://news.ycombinator.com/item?id=41707920",
+      "snippet": "We used GNUCash for a few years for small business accounting. After a while we migrated to Quickbooks Online as it has some features that GNUCash was missing, e.g., automatically pulling in PayPal and bank transactions and inventory management. This turned out to be a very frustrating experience. Due to the following:",
+      "pains": [
+        "price_hike",
+        "support_lockout"
+      ],
+      "alternatives": [
+        "GnuCash"
+      ],
+      "intent_score": 75
+    },
+    {
+      "id": "reddit_1szff8l",
+      "source": "r/QuickBooks",
+      "date": "2026-04-30",
+      "title": "Any REAL alternatives for QuickBooks Online?",
+      "url": "https://www.reddit.com/r/QuickBooks/comments/1szff8l/any_real_alternatives_for_quickbooks_online/",
+      "snippet": "With all the innovations in software why are there no good desktop alternative to QuickBooks? Asked and answered once every few days. Xero is QBO's main competitor with nearly 5 million small business customers. Zoho Books, Sage Intacct, and Odoo are also top switches.",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero",
+        "Zoho Books",
+        "Odoo",
+        "Sage"
+      ],
+      "intent_score": 70
+    },
+    {
+      "id": "reddit_1scjtl2",
+      "source": "r/smallbusiness",
+      "date": "2026-04-04",
+      "title": "Alternative to QuickBooks for accounting, payment processing (ACH), and contractors?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1scjtl2/alternative_to_quickbooks/",
+      "snippet": "Looking for an alternative to QuickBooks for accounting, payment processing (debit, credit, and ACH), and contractor 1099s. Wave is free for accounting and invoicing; Gusto or Deel recommended for contractor 1099 payroll.",
+      "pains": [
+        "payroll_ach"
+      ],
+      "alternatives": [
+        "Gusto",
+        "Wave",
+        "Deel"
+      ],
+      "intent_score": 70
+    },
+    {
+      "id": "reddit_1p3slm9",
+      "source": "r/Bookkeeping",
+      "date": "2025-11-22",
+      "title": "What software is a good alternative to QuickBooks Desktop Enterprise?",
+      "url": "https://www.reddit.com/r/Bookkeeping/comments/1p3slm9/what_software_is_a_good_alternative_to_quickbooks/",
+      "snippet": "Our company has been using QuickBooks Desktop Enterprise for several years and is looking for a reliable alternative as Intuit pushes everyone to expensive cloud plans.",
+      "pains": [
+        "price_hike",
+        "desktop_sunset"
+      ],
+      "alternatives": [],
+      "intent_score": 70
+    },
+    {
+      "id": "hn_50421089",
+      "source": "Hacker News",
+      "date": "2026-11-09",
+      "title": "RIP, Harvest",
+      "url": "https://news.ycombinator.com/item?id=50421089",
+      "snippet": "I started with mercury recently and absolutely love it. The Books stuff seems to be OK, which is a huuuuge improvement over QuickBooks Online which is now an unwieldy pile of crap that nobody should use. As of Jan 1 Mercury says they will start charging $30/month, which is cheaper than other alternatives I've found. My",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [
+        "Plaintext (Beancount/Ledger)"
+      ],
+      "intent_score": 65
+    },
+    {
+      "id": "hn_47247504",
+      "source": "Hacker News",
+      "date": "2026-03-04",
+      "title": "Show HN: YourFinanceWORKS \u2013 Open-source financial management with AI OCR",
+      "url": "https://news.ycombinator.com/item?id=47247504",
+      "snippet": "Hey HN, I've been building YourFinanceWORKS, a comprehensive open-source financial management platform that combines enterprise-grade features with AI-powered automation. Think of it as a self-hosted alternative to QuickBooks/Xero with advanced capabilities. https://github.com/snowsky/yourfinanceworks Thanks!",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 65
+    },
+    {
+      "id": "hn_47212707",
+      "source": "Hacker News",
+      "date": "2026-03-02",
+      "title": "Show HN: YourFinanceWORKS \u2013 Open-source financial management with AI",
+      "url": "https://news.ycombinator.com/item?id=47212707",
+      "snippet": "Hey HN, I've been building YourFinanceWORKS, a comprehensive open-source financial management platform that combines enterprise-grade features with AI-powered automation. Think of it as a self-hosted alternative to QuickBooks/Xero with advanced capabilities. ## What makes this interesting for HN: *Technical Architectur",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 65
+    },
+    {
+      "id": "hn_28198433",
+      "source": "Hacker News",
+      "date": "2021-08-16",
+      "title": "End of the Line for Uber",
+      "url": "https://news.ycombinator.com/item?id=28198433",
+      "snippet": "If I was the CEO, instead of thinking i could pull off self-driving cars, I would have gone with some lease/buy/discount program with Tesla and Model 3s - incentivizing an electric fleet as much as possible. I would have boosted the charging station capacity or invested in quick charger convenience areas. I would have ",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 65
+    },
+    {
+      "id": "hn_48684936",
+      "source": "Hacker News",
+      "date": "2026-06-26",
+      "title": "Ask HN: Quickbooks Alternative?",
+      "url": "https://news.ycombinator.com/item?id=48684936",
+      "snippet": "1. There will never be a viable solution until an ISO standard is published and governments force organizations to use accounting systems certified to follow the standard. 2. Vendors would have to open-source the code that allows us to understand what happened to the data after it was entered into fields and how it's p",
+      "pains": [
+        "support_lockout"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_48677045",
+      "source": "Hacker News",
+      "date": "2026-06-25",
+      "title": "Ask HN: Quickbooks Alternative?",
+      "url": "https://news.ycombinator.com/item?id=48677045",
+      "snippet": "All businesses run on Quickbooks. And so the company keeps massively raising its prices each renewal cycle even though functionally nothing has changed. I am tired of this and looking to move to another provider. I am comfortable self hosting but my CPA and tax team will need access to all the files for my multiple bus",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_47905563",
+      "source": "Hacker News",
+      "date": "2026-04-25",
+      "title": "Plain text has been around for decades and it\u2019s here to stay",
+      "url": "https://news.ycombinator.com/item?id=47905563",
+      "snippet": "That escape plan was my entire motivation. When I first started using QuickBooks I did a data export and it seemed like maybe it had everything. After a year with a disastrous UI change, spammy ads everywhere throughout the UI and by email for a product a pay a ton of money, I started to investigate alternatives and re",
+      "pains": [
+        "bloat_ux"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_44641027",
+      "source": "Hacker News",
+      "date": "2025-07-21",
+      "title": "AccountingBench: Evaluating LLMs on real long-horizon business tasks",
+      "url": "https://news.ycombinator.com/item?id=44641027",
+      "snippet": "With no context of what your business is, I hated QuickBooks, love Xero though. There's some other alternatives too, Zoho, freshbooks. Really depends what you do.",
+      "pains": [],
+      "alternatives": [
+        "Xero",
+        "FreshBooks"
+      ],
+      "intent_score": 60
+    },
+    {
+      "id": "reddit_1lm9h74",
+      "source": "r/smallbusiness",
+      "date": "2025-06-28",
+      "title": "QuickBooks alternative for a small sole proprietorship",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1lm9h74/quickbooks_alternative/",
+      "snippet": "Trying to find an alternative to QuickBooks for a small sole proprietorship needing basics and invoicing. Top alternatives cited: FreshBooks, Zoho Books, Wave, and Xero.",
+      "pains": [],
+      "alternatives": [
+        "Xero",
+        "Wave",
+        "FreshBooks",
+        "Zoho Books"
+      ],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_42527227",
+      "source": "Hacker News",
+      "date": "2024-12-27",
+      "title": "Bench accounting services shutting down",
+      "url": "https://news.ycombinator.com/item?id=42527227",
+      "snippet": "always so annoying to find bookkeepers at a fair price. In particular, charging on expenses or on transaction volume isn't aligned with value generated. Instead, bookkeepers should charge on \"anomalous transactions identified and corrected\" https://www.ledgerup.ai/ (a YC co) has a bookkeeping agent integrated with quic",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_7515644",
+      "source": "Hacker News",
+      "date": "2014-04-02",
+      "title": "Ask HN: What accounting software do you use?",
+      "url": "https://news.ycombinator.com/item?id=7515644",
+      "snippet": "My best online accounting experience so far has been with Xero. Xero has pretty good bank and payroll feed integration, good customizable tracking classes, and it's geared towards the small business user. It ends up being a little pricier than buying a prior year desktop version of QuickBooks but it seems to be the bes",
+      "pains": [
+        "payroll_ach",
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_3328150",
+      "source": "Hacker News",
+      "date": "2011-12-08",
+      "title": "Alternative to Quickbooks for accounting & customer contacts",
+      "url": "https://news.ycombinator.com/item?id=3328150",
+      "snippet": "I'm looking for an alternative to Quickbooks for my accounting and customer/vendor contact management. Wanted a more user friendly and better UI/UX for the future. Their QB Pro version is obviously very robust and great for an accountant or book keeper but I don't have really have the time to figure it all out. Plus it",
+      "pains": [
+        "bloat_ux"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
+      "id": "hn_50891514",
+      "source": "Hacker News",
+      "date": "2026-12-14",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50891514",
+      "snippet": "An open source alternative to QuickBooks/Xero. Rastrata is self-hostable, formally verified double-entry bookkeeping with a native CLI. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https://rastrata.com/ https://github.com/Gant-Street/rastrat",
+      "pains": [],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_50799701",
+      "source": "Hacker News",
+      "date": "2026-12-07",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50799701",
+      "snippet": "Formally verified double-entry bookkeeping with a native CLI. It's an open source alternative to QuickBooks/Xero. We have some neat features, like our official Stripe integration with free automatic payout splitting so you save on taxes. https://rastrata.com/",
+      "pains": [],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_45891748",
+      "source": "Hacker News",
+      "date": "2025-11-11",
+      "title": "Show HN: WorkBill \u2013 Modern Alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=45891748",
+      "snippet": "Hi HN, I am Aswin Mohan( https://aswinmohan.me ), a full-stack mobile/web developer. I have been working on WorkBill ( https://workbill.co ) for the past 6 weeks on the side and wanted to share it here. demo: https://demo.workbill.co/inbox (no signup needed) video-demo: https://www.loom.com/share/9775811960ad47d7ada890",
+      "pains": [],
+      "alternatives": [
+        "Plaintext (Beancount/Ledger)"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_44639279",
+      "source": "Hacker News",
+      "date": "2025-07-21",
+      "title": "AccountingBench: Evaluating LLMs on real long-horizon business tasks",
+      "url": "https://news.ycombinator.com/item?id=44639279",
+      "snippet": "It's a start. The world needs a better way to handle bookkeeping, and the existing tools sure aren't cutting it. Bookkeeping for my small business runs into the tens of thousands of dollars every year, and the amount of human error associated with processing assorted ecommerce and other transactions is astounding, even",
+      "pains": [
+        "price_hike",
+        "support_lockout"
+      ],
+      "alternatives": [],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_43414888",
+      "source": "Hacker News",
+      "date": "2025-03-19",
+      "title": "Launch HN: Modernbanc (YC W20) \u2013 Modern and fast accounting software",
+      "url": "https://news.ycombinator.com/item?id=43414888",
+      "snippet": "Watching QuickBooks increase in price while decreasing in quality year by year, I keep wondering when the market will finally start to break. I hope this is your break, good luck! I think \"QuickBooks, without the popup ads\" is already a good enough pitch to me.",
+      "pains": [
+        "price_hike",
+        "bloat_ux"
+      ],
+      "alternatives": [],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_42525803",
+      "source": "Hacker News",
+      "date": "2024-12-27",
+      "title": "Bench accounting services shutting down",
+      "url": "https://news.ycombinator.com/item?id=42525803",
+      "snippet": "I have a friend who works at Taxfyle and they are a great alternative. They do both taxes and bookkeeping and work with software like Quickbooks and Xero where the pro does everything for you. Definitely worth checking out if you want to check their website: https://www.taxfyle.com/bookkeeping",
+      "pains": [],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_41705431",
+      "source": "Hacker News",
+      "date": "2024-10-01",
+      "title": "GnuCash 5.9",
+      "url": "https://news.ycombinator.com/item?id=41705431",
+      "snippet": "> We live in a world where Intuit has fought VERY hard to make damn sure no one can use anything but Quickbooks It depends on geography. According to Codat's 2021 report [0] on SME accounting market share: - In the US, QuickBooks is the clear market leader, with 75.7% combined market share across their three main offer",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Xero",
+        "Wave",
+        "FreshBooks",
+        "Sage",
+        "GnuCash"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_40927521",
+      "source": "Hacker News",
+      "date": "2024-07-10",
+      "title": "Intuit to Cut 10% of Employees in Latest Round of Tech Layoffs",
+      "url": "https://news.ycombinator.com/item?id=40927521",
+      "snippet": "In the mean time Intuit raised the prices of QuickBooks desktop \"subscription\" about $100 :( to $694.43 (yes, to the penny).",
+      "pains": [
+        "price_hike",
+        "desktop_sunset"
+      ],
+      "alternatives": [],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_24871721",
+      "source": "Hacker News",
+      "date": "2020-10-23",
+      "title": "Be prolific",
+      "url": "https://news.ycombinator.com/item?id=24871721",
+      "snippet": "That's great! By the way, on a similar vein - I finally ditched QuickBooks / Quicken / all that crap and moved everything personally & for my consulting company over to hledger (which is just a slightly fancy version of ledger). Turns out, everything I hated about QuickBooks for all these years centered around its inab",
+      "pains": [],
+      "alternatives": [
+        "Plaintext (Beancount/Ledger)"
+      ],
+      "intent_score": 55
+    },
+    {
+      "id": "hn_50724823",
+      "source": "Hacker News",
+      "date": "2026-12-02",
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50724823",
+      "snippet": "Location: Remote (UTC+8, flexible overlap with US/EU) Remote: Yes (Contract / Fixed-Price Milestones / Advisory) Willing to relocate: No Technologies: Voice AI Telephony (8kHz Raw UDP/RTP, SIP, FreeSWITCH, Twilio, LiveKit, Silero VAD, libsoxr), Deterministic Financial PDF/OCR Parsers (QuickBooks .QBO / Xero reconciliat",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_50302017",
+      "source": "Hacker News",
+      "date": "2026-10-30",
+      "title": "[dead]",
+      "url": "https://news.ycombinator.com/item?id=50302017",
+      "snippet": "Zeetech Soft Solution is now part of the Microsoft Dynamics ISV Partner Ecosystem, creating new opportunities to bring Noviz AI's enterprise agentic capabilities to the Microsoft Dynamics 365 ecosystem. Our journey is driven by a broader ambition: to establish strategic partnerships across leading enterprise technology",
+      "pains": [
+        "desktop_sunset"
+      ],
+      "alternatives": [
+        "Odoo"
+      ],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_49917997",
+      "source": "Hacker News",
+      "date": "2026-10-01",
+      "title": "Show HN: Ekselio \u2013 Loveable for finance workflows (local first)",
+      "url": "https://news.ycombinator.com/item?id=49917997",
+      "snippet": "Thank you \u2013 that\u2019s a real bug. Tried your prompt and looks like the dashboard drew only the first column. Thank you again, I\u2019m fixing this as we speak \u2013 appreciate you taking the time to try this Re: better model\u2026 yes, eventually I\u2019ll upgrade \u2013 some context though on architecture: currently, the platform connects to Fr",
+      "pains": [
+        "bloat_ux"
+      ],
+      "alternatives": [
+        "Xero"
+      ],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_44952418",
+      "source": "Hacker News",
+      "date": "2025-08-19",
+      "title": "Ask HN: SaaS Bookkeeping and Accounting",
+      "url": "https://news.ycombinator.com/item?id=44952418",
+      "snippet": "My bookkeeper and accountant are from the same company. I'm trying to find alternatives as I'm not happy with their services. They just use Quickbooks which is fine. But really trying to track down accountants used by SaaS companies. I've noticed some SaaS companies start to implement the collection of taxes for each s",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_44106567",
+      "source": "Hacker News",
+      "date": "2025-05-27",
+      "title": "Google is burying the web alive",
+      "url": "https://news.ycombinator.com/item?id=44106567",
+      "snippet": "Search is one of the best ways for startups to compete against incumbents. AI will prioritize known / most popular brands. Want to start an alternative to QuickBooks? Using search you could get hundreds of thousands of people on your website. In the future? AI will recommend QuickBooks.",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_43281861",
+      "source": "Hacker News",
+      "date": "2025-03-06",
+      "title": "Windows Is Free for Business (2008)",
+      "url": "https://news.ycombinator.com/item?id=43281861",
+      "snippet": "Not everyone is a Linux user, or willing to become one. You can install Ubuntu on 100 Thinkpads and have that be the official OS of your company. The tech folks will love it, but Mr Smith in accounting will be angry and confused. QuickBooks doesn't work, how will he get anything done ? He doesn't want an open source al",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_41703697",
+      "source": "Hacker News",
+      "date": "2024-10-01",
+      "title": "GnuCash 5.9",
+      "url": "https://news.ycombinator.com/item?id=41703697",
+      "snippet": "I use GnuCash for business accounting and it does what I need. I don't use QuickBooks as VC's recommend in blog posts. QB has some convenient features, but that is not enough for me to pay the price QB is asking. I don't need VC money or a CPA. I haven't tried using GnuCash with Sqlite, but I would like to experiment w",
+      "pains": [
+        "price_hike"
+      ],
+      "alternatives": [
+        "GnuCash"
+      ],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_41197416",
+      "source": "Hacker News",
+      "date": "2024-08-08",
+      "title": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
+      "url": "https://news.ycombinator.com/item?id=41197416",
+      "snippet": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_37649811",
+      "source": "Hacker News",
+      "date": "2023-09-25",
+      "title": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=37649811",
+      "snippet": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    }
+  ]
+}
