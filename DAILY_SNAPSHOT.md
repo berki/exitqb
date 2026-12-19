@@ -1,4 +1,4 @@
-# DAILY_SNAPSHOT (2026-12-18)
+# DAILY_SNAPSHOT (2026-12-19)
 - Total verified switching signals: 72 (+72 new this run)
 - Sources: {'r/QuickBooks': 3, 'r/smallbusiness': 3, 'Hacker News': 65, 'r/Bookkeeping': 1}
 
