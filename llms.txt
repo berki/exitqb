@@ -1,6 +1,6 @@
 # ExitQB — Independent US QuickBooks & Payroll Switching Guide
 
-> Community-backed QuickBooks & Payroll alternatives summarized from 72+ real US small business switching threads on Reddit and Hacker News.
+> Community-backed QuickBooks & Payroll alternatives summarized from 73+ real US small business switching threads on Reddit and Hacker News.
 
 ## Core Tools & Guides
 - [10-Second Exit Matcher](https://berki.github.io/exitqb/): Interactive tool matching US small businesses by team size and pain point.
