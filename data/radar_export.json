@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T21:26:46+00:00",
-  "total_signals": 73,
-  "new_signals_this_run": 73,
+  "generated_at": "2026-12-22T19:48:38+00:00",
+  "total_signals": 72,
+  "new_signals_this_run": 72,
   "sources": {
     "r/QuickBooks": 3,
     "r/smallbusiness": 3,
-    "Hacker News": 66,
+    "Hacker News": 65,
     "r/Bookkeeping": 1
   },
   "top_pains": [
@@ -19,7 +19,7 @@
     ],
     [
       "bloat_ux",
-      6
+      5
     ],
     [
       "support_lockout",
@@ -372,19 +372,6 @@
       "intent_score": 60
     },
     {
-      "id": "hn_40109558",
-      "source": "Hacker News",
-      "date": "2024-04-21",
-      "title": "Ask HN: Are Personal Finance Apps Falling Short for Anyone Else?",
-      "url": "https://news.ycombinator.com/item?id=40109558",
-      "snippet": "In my experience with occasional / sporadic deep dives into this space, the big problem is with the data/integration. At best, you can mostly get things into OFX files / quickbooks, or CSV / import into something else, but it's always a bit clunky, authentication is a pain, and every bank / provider does it a bit diffe",
-      "pains": [
-        "bloat_ux"
-      ],
-      "alternatives": [],
-      "intent_score": 60
-    },
-    {
       "id": "hn_7515644",
       "source": "Hacker News",
       "date": "2014-04-02",
@@ -639,6 +626,17 @@
       "title": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
       "url": "https://news.ycombinator.com/item?id=41197416",
       "snippet": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_37649811",
+      "source": "Hacker News",
+      "date": "2023-09-25",
+      "title": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=37649811",
+      "snippet": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
       "pains": [],
       "alternatives": [],
       "intent_score": 50
