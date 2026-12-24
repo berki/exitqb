@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T19:27:38+00:00",
-  "total_signals": 73,
-  "new_signals_this_run": 73,
+  "generated_at": "2026-12-24T19:23:31+00:00",
+  "total_signals": 76,
+  "new_signals_this_run": 76,
   "sources": {
     "r/QuickBooks": 3,
     "r/smallbusiness": 3,
-    "Hacker News": 66,
+    "Hacker News": 69,
     "r/Bookkeeping": 1
   },
   "top_pains": [
@@ -23,7 +23,7 @@
     ],
     [
       "support_lockout",
-      4
+      5
     ],
     [
       "payroll_ach",
@@ -56,12 +56,12 @@
       3
     ],
     [
-      "Plaintext (Beancount/Ledger)",
+      "Odoo",
       3
     ],
     [
-      "Odoo",
-      2
+      "Plaintext (Beancount/Ledger)",
+      3
     ],
     [
       "Gusto",
@@ -385,6 +385,19 @@
       "intent_score": 60
     },
     {
+      "id": "hn_37651188",
+      "source": "Hacker News",
+      "date": "2023-09-25",
+      "title": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=37651188",
+      "snippet": "> The deployment is really easy to do I mean, fwiw here's what we do to deploy QuickBooks: double click on image or CD, drag/double click icon, follow any prompts, now it's done. Click on icon in dock to launch QB thereafter. There was no need to read any FAQS, join a Discord or even send an email. That would be my def",
+      "pains": [
+        "support_lockout"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
       "id": "hn_7515644",
       "source": "Hacker News",
       "date": "2014-04-02",
@@ -527,6 +540,19 @@
       "intent_score": 55
     },
     {
+      "id": "hn_36122139",
+      "source": "Hacker News",
+      "date": "2023-05-30",
+      "title": "An open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=36122139",
+      "snippet": "If you are going to self host , why not just selfhost a fullblown alternative such as ERPNext or Odoo , they all are much capable than quickbook. https://github.com/frappe/erpnext https://odoo.com I prefer erpnext/FBook over odoo due to much better performance ,not gimped by freemium/opencoure model (ERPNext promise no",
+      "pains": [],
+      "alternatives": [
+        "Odoo"
+      ],
+      "intent_score": 55
+    },
+    {
       "id": "hn_24871721",
       "source": "Hacker News",
       "date": "2020-10-23",
@@ -538,6 +564,17 @@
         "Plaintext (Beancount/Ledger)"
       ],
       "intent_score": 55
+    },
+    {
+      "id": "hn_51038535",
+      "source": "Hacker News",
+      "date": "2026-12-24",
+      "title": "An open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=51038535",
+      "snippet": "An open-source alternative to QuickBooks",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
     },
     {
       "id": "hn_50724823",
@@ -602,43 +639,6 @@
       "title": "Google is burying the web alive",
       "url": "https://news.ycombinator.com/item?id=44106567",
       "snippet": "Search is one of the best ways for startups to compete against incumbents. AI will prioritize known / most popular brands. Want to start an alternative to QuickBooks? Using search you could get hundreds of thousands of people on your website. In the future? AI will recommend QuickBooks.",
-      "pains": [],
-      "alternatives": [],
-      "intent_score": 50
-    },
-    {
-      "id": "hn_43281861",
-      "source": "Hacker News",
-      "date": "2025-03-06",
-      "title": "Windows Is Free for Business (2008)",
-      "url": "https://news.ycombinator.com/item?id=43281861",
-      "snippet": "Not everyone is a Linux user, or willing to become one. You can install Ubuntu on 100 Thinkpads and have that be the official OS of your company. The tech folks will love it, but Mr Smith in accounting will be angry and confused. QuickBooks doesn't work, how will he get anything done ? He doesn't want an open source al",
-      "pains": [],
-      "alternatives": [],
-      "intent_score": 50
-    },
-    {
-      "id": "hn_41703697",
-      "source": "Hacker News",
-      "date": "2024-10-01",
-      "title": "GnuCash 5.9",
-      "url": "https://news.ycombinator.com/item?id=41703697",
-      "snippet": "I use GnuCash for business accounting and it does what I need. I don't use QuickBooks as VC's recommend in blog posts. QB has some convenient features, but that is not enough for me to pay the price QB is asking. I don't need VC money or a CPA. I haven't tried using GnuCash with Sqlite, but I would like to experiment w",
-      "pains": [
-        "price_hike"
-      ],
-      "alternatives": [
-        "GnuCash"
-      ],
-      "intent_score": 50
-    },
-    {
-      "id": "hn_41197416",
-      "source": "Hacker News",
-      "date": "2024-08-08",
-      "title": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
-      "url": "https://news.ycombinator.com/item?id=41197416",
-      "snippet": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
       "pains": [],
       "alternatives": [],
       "intent_score": 50

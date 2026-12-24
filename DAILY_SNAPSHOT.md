@@ -1,12 +1,12 @@
-# DAILY_SNAPSHOT (2026-12-23)
-- Total verified switching signals: 73 (+73 new this run)
-- Sources: {'r/QuickBooks': 3, 'r/smallbusiness': 3, 'Hacker News': 66, 'r/Bookkeeping': 1}
+# DAILY_SNAPSHOT (2026-12-24)
+- Total verified switching signals: 76 (+76 new this run)
+- Sources: {'r/QuickBooks': 3, 'r/smallbusiness': 3, 'Hacker News': 69, 'r/Bookkeeping': 1}
 
 ## Top Pain Drivers
 - price_hike: 19
 - desktop_sunset: 13
 - bloat_ux: 6
-- support_lockout: 4
+- support_lockout: 5
 - payroll_ach: 2
 
 ## Most Mentioned Alternatives
@@ -16,8 +16,8 @@
 - Zoho Books: 4
 - GnuCash: 4
 - Sage: 3
+- Odoo: 3
 - Plaintext (Beancount/Ledger): 3
-- Odoo: 2
 
 ## Top 5 Highest-Intent Recent Discussions
 - [95] (r/QuickBooks, 2026-02-13) Best Alternatives to QuickBooks? -> https://www.reddit.com/r/QuickBooks/comments/1r43tof/best_alternatives_to_quickbooks/
