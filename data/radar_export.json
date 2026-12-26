@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:11:28+00:00",
+  "generated_at": "2026-12-26T17:55:33+00:00",
   "total_signals": 73,
   "new_signals_this_run": 73,
   "sources": {
@@ -11,11 +11,11 @@
   "top_pains": [
     [
       "price_hike",
-      19
+      20
     ],
     [
       "desktop_sunset",
-      13
+      12
     ],
     [
       "bloat_ux",
@@ -183,6 +183,20 @@
         "GnuCash"
       ],
       "intent_score": 75
+    },
+    {
+      "id": "hn_51061061",
+      "source": "Hacker News",
+      "date": "2026-12-26",
+      "title": "End of an Era",
+      "url": "https://news.ycombinator.com/item?id=51061061",
+      "snippet": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, SalesForce, Quickbooks, etc I've read months ago that a company switched from Slack to Mattermost saving ",
+      "pains": [
+        "price_hike",
+        "bloat_ux"
+      ],
+      "alternatives": [],
+      "intent_score": 70
     },
     {
       "id": "reddit_1szff8l",
@@ -367,19 +381,6 @@
       "snippet": "always so annoying to find bookkeepers at a fair price. In particular, charging on expenses or on transaction volume isn't aligned with value generated. Instead, bookkeepers should charge on \"anomalous transactions identified and corrected\" https://www.ledgerup.ai/ (a YC co) has a bookkeeping agent integrated with quic",
       "pains": [
         "price_hike"
-      ],
-      "alternatives": [],
-      "intent_score": 60
-    },
-    {
-      "id": "hn_40109558",
-      "source": "Hacker News",
-      "date": "2024-04-21",
-      "title": "Ask HN: Are Personal Finance Apps Falling Short for Anyone Else?",
-      "url": "https://news.ycombinator.com/item?id=40109558",
-      "snippet": "In my experience with occasional / sporadic deep dives into this space, the big problem is with the data/integration. At best, you can mostly get things into OFX files / quickbooks, or CSV / import into something else, but it's always a bit clunky, authentication is a pain, and every bank / provider does it a bit diffe",
-      "pains": [
-        "bloat_ux"
       ],
       "alternatives": [],
       "intent_score": 60

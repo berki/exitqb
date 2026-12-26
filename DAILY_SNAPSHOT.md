@@ -1,10 +1,10 @@
-# DAILY_SNAPSHOT (2026-12-25)
+# DAILY_SNAPSHOT (2026-12-26)
 - Total verified switching signals: 73 (+73 new this run)
 - Sources: {'r/QuickBooks': 3, 'r/smallbusiness': 3, 'Hacker News': 66, 'r/Bookkeeping': 1}
 
 ## Top Pain Drivers
-- price_hike: 19
-- desktop_sunset: 13
+- price_hike: 20
+- desktop_sunset: 12
 - bloat_ux: 6
 - support_lockout: 4
 - payroll_ach: 2
