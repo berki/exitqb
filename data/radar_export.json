@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T17:55:33+00:00",
-  "total_signals": 73,
-  "new_signals_this_run": 73,
+  "generated_at": "2026-12-27T18:21:09+00:00",
+  "total_signals": 72,
+  "new_signals_this_run": 72,
   "sources": {
     "r/QuickBooks": 3,
     "r/smallbusiness": 3,
-    "Hacker News": 66,
+    "Hacker News": 65,
     "r/Bookkeeping": 1
   },
   "top_pains": [
     [
       "price_hike",
-      20
+      19
     ],
     [
       "desktop_sunset",
@@ -19,7 +19,7 @@
     ],
     [
       "bloat_ux",
-      6
+      7
     ],
     [
       "support_lockout",
@@ -386,6 +386,19 @@
       "intent_score": 60
     },
     {
+      "id": "hn_40109558",
+      "source": "Hacker News",
+      "date": "2024-04-21",
+      "title": "Ask HN: Are Personal Finance Apps Falling Short for Anyone Else?",
+      "url": "https://news.ycombinator.com/item?id=40109558",
+      "snippet": "In my experience with occasional / sporadic deep dives into this space, the big problem is with the data/integration. At best, you can mostly get things into OFX files / quickbooks, or CSV / import into something else, but it's always a bit clunky, authentication is a pain, and every bank / provider does it a bit diffe",
+      "pains": [
+        "bloat_ux"
+      ],
+      "alternatives": [],
+      "intent_score": 60
+    },
+    {
       "id": "hn_7515644",
       "source": "Hacker News",
       "date": "2014-04-02",
@@ -511,20 +524,6 @@
         "Sage",
         "GnuCash"
       ],
-      "intent_score": 55
-    },
-    {
-      "id": "hn_40927521",
-      "source": "Hacker News",
-      "date": "2024-07-10",
-      "title": "Intuit to Cut 10% of Employees in Latest Round of Tech Layoffs",
-      "url": "https://news.ycombinator.com/item?id=40927521",
-      "snippet": "In the mean time Intuit raised the prices of QuickBooks desktop \"subscription\" about $100 :( to $694.43 (yes, to the penny).",
-      "pains": [
-        "price_hike",
-        "desktop_sunset"
-      ],
-      "alternatives": [],
       "intent_score": 55
     },
     {
