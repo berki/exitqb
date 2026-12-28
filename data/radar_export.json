@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-27T18:21:09+00:00",
-  "total_signals": 72,
-  "new_signals_this_run": 72,
+  "generated_at": "2026-12-28T23:11:30+00:00",
+  "total_signals": 73,
+  "new_signals_this_run": 73,
   "sources": {
     "r/QuickBooks": 3,
     "r/smallbusiness": 3,
-    "Hacker News": 65,
+    "Hacker News": 66,
     "r/Bookkeeping": 1
   },
   "top_pains": [
     [
       "price_hike",
-      19
+      18
     ],
     [
       "desktop_sunset",
-      12
+      11
     ],
     [
       "bloat_ux",
-      7
+      5
     ],
     [
       "support_lockout",
@@ -33,7 +33,7 @@
   "top_alternatives": [
     [
       "Xero",
-      15
+      16
     ],
     [
       "Wave",
@@ -183,20 +183,6 @@
         "GnuCash"
       ],
       "intent_score": 75
-    },
-    {
-      "id": "hn_51061061",
-      "source": "Hacker News",
-      "date": "2026-12-26",
-      "title": "End of an Era",
-      "url": "https://news.ycombinator.com/item?id=51061061",
-      "snippet": "Spot on, from top to bottom I'll add that if any corporation spends more in a monthly subscription for a SAAS than the time it takes to replicate it, they're throwing money away. And I am talking about Slack, Jira, SalesForce, Quickbooks, etc I've read months ago that a company switched from Slack to Mattermost saving ",
-      "pains": [
-        "price_hike",
-        "bloat_ux"
-      ],
-      "alternatives": [],
-      "intent_score": 70
     },
     {
       "id": "reddit_1szff8l",
@@ -381,19 +367,6 @@
       "snippet": "always so annoying to find bookkeepers at a fair price. In particular, charging on expenses or on transaction volume isn't aligned with value generated. Instead, bookkeepers should charge on \"anomalous transactions identified and corrected\" https://www.ledgerup.ai/ (a YC co) has a bookkeeping agent integrated with quic",
       "pains": [
         "price_hike"
-      ],
-      "alternatives": [],
-      "intent_score": 60
-    },
-    {
-      "id": "hn_40109558",
-      "source": "Hacker News",
-      "date": "2024-04-21",
-      "title": "Ask HN: Are Personal Finance Apps Falling Short for Anyone Else?",
-      "url": "https://news.ycombinator.com/item?id=40109558",
-      "snippet": "In my experience with occasional / sporadic deep dives into this space, the big problem is with the data/integration. At best, you can mostly get things into OFX files / quickbooks, or CSV / import into something else, but it's always a bit clunky, authentication is a pain, and every bank / provider does it a bit diffe",
-      "pains": [
-        "bloat_ux"
       ],
       "alternatives": [],
       "intent_score": 60
@@ -641,6 +614,28 @@
       "alternatives": [
         "GnuCash"
       ],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_41197416",
+      "source": "Hacker News",
+      "date": "2024-08-08",
+      "title": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
+      "url": "https://news.ycombinator.com/item?id=41197416",
+      "snippet": "Bigcapital \u2013 An open source alternative to Quickbooks releases v0.19.0",
+      "pains": [],
+      "alternatives": [],
+      "intent_score": 50
+    },
+    {
+      "id": "hn_37649811",
+      "source": "Hacker News",
+      "date": "2023-09-25",
+      "title": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "url": "https://news.ycombinator.com/item?id=37649811",
+      "snippet": "Show HN: Bigcapital - A open-source alternative to QuickBooks",
+      "pains": [],
+      "alternatives": [],
       "intent_score": 50
     }
   ]

@@ -10,3 +10,4 @@
 - `2026-12-25T19:11:28+00:00` | total=73 | new=73 | top_pain=[('price_hike', 19)] | top_alt=[('Xero', 15)]
 - `2026-12-26T17:55:33+00:00` | total=73 | new=73 | top_pain=[('price_hike', 20)] | top_alt=[('Xero', 15)]
 - `2026-12-27T18:21:09+00:00` | total=72 | new=72 | top_pain=[('price_hike', 19)] | top_alt=[('Xero', 15)]
+- `2026-12-28T23:11:30+00:00` | total=73 | new=73 | top_pain=[('price_hike', 18)] | top_alt=[('Xero', 16)]
