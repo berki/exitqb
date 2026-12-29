@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T23:11:30+00:00",
-  "total_signals": 73,
-  "new_signals_this_run": 73,
+  "generated_at": "2026-12-29T20:37:38+00:00",
+  "total_signals": 71,
+  "new_signals_this_run": 71,
   "sources": {
     "r/QuickBooks": 3,
     "r/smallbusiness": 3,
-    "Hacker News": 66,
+    "Hacker News": 64,
     "r/Bookkeeping": 1
   },
   "top_pains": [
@@ -15,7 +15,7 @@
     ],
     [
       "desktop_sunset",
-      11
+      12
     ],
     [
       "bloat_ux",
@@ -33,7 +33,7 @@
   "top_alternatives": [
     [
       "Xero",
-      16
+      15
     ],
     [
       "Wave",
